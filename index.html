@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Regal Rentals Experience</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div class="skip">
+    <a href="#main">Skip to Main Content</a>
+  </div>
+
+  <header class="site-header">
+    <div class="header-bar">
+      <a href="#home" class="brand" aria-label="Regal Rentals home">
+        <svg class="brand-mark" viewBox="0 0 64 64" role="img" aria-label="Regal Rentals crown logo">
+          <path d="M10 48 18 18l14 14 14-14 8 30" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d="M18 48h28" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"></path>
+          <circle cx="18" cy="18" r="3"></circle>
+          <circle cx="32" cy="32" r="3"></circle>
+          <circle cx="46" cy="18" r="3"></circle>
+        </svg>
+        <span>
+          <strong>King and Queen Throne Chairs</strong>
+          <small>Throne chairs, tables, chairs, and event setups</small>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch to dark mode">
+          <span aria-hidden="true">◐</span>
+        </button>
+        <a class="header-cta" href="#booking">Request Your Date</a>
+      </div>
+    </div>
+
+    <div class="header-top" aria-label="Featured rental inspiration gallery">
+      <img src="images/promphoto.png" alt="african american prom couple posing for picture" width="80" height="80" class="header-img">
+      <img src="images/familyreunion.png" alt="african american family reunion picture" width="80" height="80" class="header-img">
+      <img src="images/babyshower.png" alt="african american baby shower picture" width="80" height="80" class="header-img">
+      <img src="images/birthday.png" alt="african american birthday celebration picture" width="80" height="80" class="header-img">
+      <img src="images/funeralrepass.png" alt="african american funeral repass picture" width="80" height="80" class="header-img">
+      <img src="images/wedding.png" alt="african american wedding celebration picture" width="80" height="80" class="header-img">
+    </div>
+
+    <section id="home" class="hero card">
+      <div class="hero-copy">
+        <p class="eyebrow">Luxury event rentals with a royal touch</p>
+        <h1>Statement pieces for celebrations that deserve a grand entrance.</h1>
+        <p class="hero-text">This prelim site reuses the interactive structure of your earlier project and reshapes it into a polished rental brand for king and queen chairs, tables, tents, and curated event styling.</p>
+        <div class="hero-actions">
+          <a href="#booking" class="primary-link">Check Event Availability</a>
+          <a href="#inventory" class="secondary-link">Browse Rentals</a>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <div class="hero-image-shell">
+          <img src="images/eventimage.png" alt="Placeholder luxury throne chair and event staging" width="450" height="550" class="hero-image">
+        </div>
+        <div class="hero-note">
+          <p><strong>Prelim build:</strong> placeholder images can be swapped with your own links later.</p>
+        </div>
+      </div>
+    </section>
+
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#inventory">Inventory</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#booking">Booking</a></li>
+        <li><a href="#details">Details</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="container">
+    <section id="about" class="card profile">
+      <h2>About the Experience</h2>
+      <div class="profile-layout">
+        <div class="profile-left">
+          <img src="images/eventsetup.png" alt="Placeholder featured event setup with table and chairs" width="240" height="300" class="profile-image">
+          <p><span class="pr-badge">Royal rentals for birthdays, showers, weddings, and private events</span></p>
+        </div>
+        <div class="profile-right">
+          <p class="profile-intro">This updated concept keeps the approachable card-based flow of your previous website, but reframes the content around event rentals. Instead of highlighting albums and songs, the page now focuses on signature inventory, premium presentation, and a simple request process that helps clients inquire about dates without a lot of manual back-and-forth.</p>
+          <div class="profile-highlight">
+            <p>Perfect for milestone birthdays, baby showers, bridal events, graduations, church banquets, and upscale private parties that need eye-catching seating, practical event pieces, and a polished look.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="inventory" class="card controls">
+      <h2>Browse Inventory</h2>
+      <form action="#" method="get" id="inventory-form">
+        <fieldset>
+          <div class="form-group">
+            <label for="inventory-filter">Filter by rental category</label>
+            <select id="inventory-filter" name="inventory_filter">
+              <option value="all">All rentals</option>
+              <option value="throne chairs">Throne chairs</option>
+              <option value="tables">Tables</option>
+              <option value="chairs">Chairs</option>
+              <option value="tents">Tents</option>
+              <option value="packages">Packages</option>
+            </select>
+          </div>
+          <button type="submit">Apply Filter</button>
+        </fieldset>
+      </form>
+    </section>
+
+    <section class="songs" aria-labelledby="inventory-heading">
+      <h2 id="inventory-heading">Featured Rentals</h2>
+      <ol class="song-list">
+        <li>
+          <article class="song-card" data-category="throne chairs" data-item="King throne chair">
+            <header class="song-card-header">
+              <h3>King Throne Chair</h3>
+              <p><span class="card-tag">Signature seating</span></p>
+            </header>
+            <div class="song-layout">
+              <div class="record-panel">
+                <img src="images/blackthronechair.png" alt="image of black king throne chair rental" width="320" height="320" class="song-image">
+              </div>
+              <div class="details-panel">
+                <dl>
+                  <dt>Best for</dt>
+                  <dd>Birthdays, formal portraits, VIP seating, and focal-point styling.</dd>
+                  <dt>Style</dt>
+                  <dd>Bold silhouette, regal presence, and elevated photo appeal.</dd>
+                  <dt>Why clients choose it</dt>
+                  <dd>It creates an immediate centerpiece and gives the event a luxurious visual anchor.</dd>
+                </dl>
+                <div class="song-actions">
+                  <button type="button" class="toggle-meaning">View details</button>
+                </div>
+                <div class="song-meaning" hidden>
+                  <p>Use this piece when the host or guest of honor needs a dramatic, memorable seat that instantly photographs well and sets the tone for the entire event design.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </li>
+
+        <li>
+          <article class="song-card" data-category="throne chairs" data-item="Queen throne chair">
+            <header class="song-card-header">
+              <h3>Queen Throne Chair</h3>
+              <p><span class="card-tag">Elegant accent</span></p>
+            </header>
+            <div class="song-layout">
+              <div class="record-panel">
+                <img src="images/whitethronechair.png" alt="image of white queen throne chair rental" width="320" height="320" class="song-image">
+              </div>
+              <div class="details-panel">
+                <dl>
+                  <dt>Best for</dt>
+                  <dd>Baby showers, bridal events, sweetheart seating, and styled displays.</dd>
+                  <dt>Style</dt>
+                  <dd>Refined lines with regal detail and a softer formal presence.</dd>
+                  <dt>Why clients choose it</dt>
+                  <dd>It adds polish and presence without overwhelming the rest of the setup.</dd>
+                </dl>
+                <div class="song-actions">
+                  <button type="button" class="toggle-meaning">View details</button>
+                </div>
+                <div class="song-meaning" hidden>
+                  <p>This option works especially well when clients want a royal theme, feminine luxury styling, or a paired setup with a matching king chair.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </li>
+
+        <li>
+          <article class="song-card" data-category="tables" data-item="Guest tables">
+            <header class="song-card-header">
+              <h3>Guest Tables</h3>
+              <p><span class="card-tag">Foundation rental</span></p>
+            </header>
+            <div class="song-layout">
+              <div class="record-panel">
+                <img src="images/tablesandchairs.jpeg" alt="image of event tables and chairs rental" width="320" height="320" class="song-image">
+              </div>
+              <div class="details-panel">
+                <dl>
+                  <dt>Best for</dt>
+                  <dd>Dining layouts, dessert displays, gift tables, and guest seating.</dd>
+                  <dt>Style</dt>
+                  <dd>Versatile event base for both simple and fully styled celebrations.</dd>
+                  <dt>Why clients choose it</dt>
+                  <dd>It supports the flow of the event while allowing decor to take center stage.</dd>
+                </dl>
+                <div class="song-actions">
+                  <button type="button" class="toggle-meaning">View details</button>
+                </div>
+                <div class="song-meaning" hidden>
+                  <p>Tables may seem practical, but they shape circulation, guest comfort, and the overall event layout, making them one of the most important planning pieces.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </li>
+
+        <li>
+          <article class="song-card" data-category="tents" data-item="Event tents">
+            <header class="song-card-header">
+              <h3>Event Tents</h3>
+              <p><span class="card-tag">Outdoor coverage</span></p>
+            </header>
+            <div class="song-layout">
+              <div class="record-panel">
+                <img src="images/tent.jpg" alt="image of event tent rental" width="320" height="320" class="song-image">
+              </div>
+              <div class="details-panel">
+                <dl>
+                  <dt>Best for</dt>
+                  <dd>Outdoor parties, weather coverage, shaded seating, and flexible layouts.</dd>
+                  <dt>Style</dt>
+                  <dd>Practical structure with room for elegant draping, lighting, or signage.</dd>
+                  <dt>Why clients choose it</dt>
+                  <dd>It protects the event while expanding the usable space for guests.</dd>
+                </dl>
+                <div class="song-actions">
+                  <button type="button" class="toggle-meaning">View details</button>
+                </div>
+                <div class="song-meaning" hidden>
+                  <p>Tents help clients plan with more confidence because they support outdoor events while still leaving room for a polished, upscale presentation.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </li>
+
+        <li>
+          <article class="song-card" data-category="packages" data-item="Royal package">
+            <header class="song-card-header">
+              <h3>Royal Package</h3>
+              <p><span class="card-tag">Bundled setup</span></p>
+            </header>
+            <div class="song-layout">
+              <div class="record-panel">
+                <img src="https://picsum.photos/seed/package/640/640" alt="Placeholder premium party rental package" width="320" height="320" class="song-image">
+              </div>
+              <div class="details-panel">
+                <dl>
+                  <dt>Best for</dt>
+                  <dd>Clients who want a faster path to a coordinated event setup.</dd>
+                  <dt>Style</dt>
+                  <dd>Bundled selections that create a polished look with less guesswork.</dd>
+                  <dt>Why clients choose it</dt>
+                  <dd>Packages save time and make it easier to request a complete event vision in one step.</dd>
+                </dl>
+                <div class="song-actions">
+                  <button type="button" class="toggle-meaning">View details</button>
+                </div>
+                <div class="song-meaning" hidden>
+                  <p>Package options are ideal for preliminary booking workflows because they shorten decision-making and make the quote request form faster to complete.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </li>
+      </ol>
+    </section>
+
+    <section id="gallery" class="card comments">
+      <h2>Styled Gallery</h2>
+      <ul class="gallery-grid">
+        <li><img src="https://picsum.photos/seed/gallery1/700/520" alt="Placeholder throne chair photo setup" width="350" height="260" class="gallery-image"></li>
+        <li><img src="https://picsum.photos/seed/gallery2/700/520" alt="Placeholder luxury event table setting" width="350" height="260" class="gallery-image"></li>
+        <li><img src="https://picsum.photos/seed/gallery3/700/520" alt="Placeholder tented event celebration" width="350" height="260" class="gallery-image"></li>
+      </ul>
+    </section>
+
+    <section id="booking" class="card booking-card">
+      <h2>Request Your Date</h2>
+      <p class="booking-intro">This hybrid form is a quick prelim option for collecting the details needed to start a booking conversation without requiring a full scheduling platform yet.</p>
+      <form id="booking-form" class="booking-form" action="#" method="post">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="client-name">Full name</label>
+            <input id="client-name" name="client_name" type="text" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="client-email">Email</label>
+            <input id="client-email" name="client_email" type="email" placeholder="name@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="client-phone">Phone</label>
+            <input id="client-phone" name="client_phone" type="tel" placeholder="(555) 555-5555">
+          </div>
+          <div class="form-group">
+            <label for="event-date">Event date</label>
+            <input id="event-date" name="event_date" type="date" required>
+          </div>
+          <div class="form-group">
+            <label for="event-type">Event type</label>
+            <select id="event-type" name="event_type" required>
+              <option value="">Select one</option>
+              <option>Birthday party</option>
+              <option>Baby shower</option>
+              <option>Wedding or reception</option>
+              <option>Graduation</option>
+              <option>Church or banquet event</option>
+              <option>Other private event</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="guest-count">Guest count</label>
+            <input id="guest-count" name="guest_count" type="number" min="1" placeholder="Approximate guests">
+          </div>
+          <div class="form-group form-group-wide">
+            <label for="rental-needs">Rental needs</label>
+            <select id="rental-needs" name="rental_needs">
+              <option value="">Select a focus</option>
+              <option>King Throne Chair</option>
+              <option>Queen Throne Chair</option>
+              <option>Tables</option>
+              <option>Chairs</option>
+              <option>Royal Package</option>
+              <option>Multiple Items</option>
+            </select>
+          </div>
+          <div class="form-group form-group-wide">
+            <label for="event-location">Venue or city</label>
+            <input id="event-location" name="event_location" type="text" placeholder="Venue name or city">
+          </div>
+          <div class="form-group form-group-wide">
+            <label for="event-notes">Setup notes</label>
+            <textarea id="event-notes" name="event_notes" rows="5" placeholder="Tell us about your setup, colors, timing, or preferred pieces."></textarea>
+          </div>
+        </div>
+        <div class="song-actions form-actions">
+          <button type="submit">Submit request</button>
+          <button type="button" class="toggle-meaning booking-helper">What happens next?</button>
+        </div>
+        <div class="song-meaning form-explainer" hidden>
+          <p>For a future live version, this form can be connected to email handling, Google Forms, Formspree, or a CRM workflow so requests are sent directly to the business owner with minimal manual effort.</p>
+        </div>
+        <div class="form-confirmation" aria-live="polite" hidden>
+          <p>Your request has been captured for this demo layout. In the live version, this can route to email or a booking workflow.</p>
+        </div>
+      </form>
+    </section>
+
+    <section id="details" class="card comments">
+      <h2>Client Experience</h2>
+      <ul>
+        <li>
+          <h3>Simple request flow</h3>
+          <p>The page is designed to help visitors move quickly from browsing to inquiry, with one primary booking action and a request form that asks only for the most important event details.</p>
+        </li>
+        <li>
+          <h3>Ready for upgrades</h3>
+          <p>This prelim version is intentionally lightweight, so it can later grow into a fuller booking setup, pricing guide, gallery expansion, or automated request pipeline without changing the overall site structure.</p>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>King and Queen Throne Chairs Experience</p>
+    <p><a href="#booking">Start your request</a></p>
+    <p><small>Preliminary concept build for party rental services.</small></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
